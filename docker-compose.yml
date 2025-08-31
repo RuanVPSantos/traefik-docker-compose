@@ -26,5 +26,5 @@ services:
       - proxy
 
 networks:
-  proxy:
+  traefik_proxy:
     driver: bridge
